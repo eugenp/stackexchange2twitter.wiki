@@ -6,6 +6,8 @@
 
 # Very basic deploy
 ```
+/opt/tomcat/bin/catalina.sh stop
+
 cd /opt/git/java-stackexchange/
 git pull
 /opt/maven/bin/mvn clean install
@@ -16,6 +18,8 @@ git pull
 
 rm -Rf /opt/tomcat/webapps/stackexchange2twitter.war
 cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.1-SNAPSHOT.war /opt/tomcat/webapps/stackexchange2twitter.war
+
+/opt/tomcat/bin/catalina.sh start
 
 echo "Done"
 ```
