@@ -16,4 +16,6 @@ git pull
 
 rm -Rf /opt/tomcat/webapps/stackexchange2twitter.war
 cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.1-SNAPSHOT.war /opt/tomcat/webapps/stackexchange2twitter.war
+
+echo "Done"
 ```
