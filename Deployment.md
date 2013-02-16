@@ -4,10 +4,8 @@
 - [Setup Tomcat](https://github.com/eugenp/REST/wiki/Setup:-Tomcat)
 
 
-# Very basic deploy
+# Basic Build
 ```
-/opt/tomcat/bin/catalina.sh stop
-
 cd /opt/git/java-stackexchange/
 git pull
 /opt/maven/bin/mvn clean install
@@ -15,6 +13,11 @@ git pull
 cd /opt/git/stackexchange2twitter/
 git pull
 /opt/maven/bin/mvn clean install
+```
+
+# Basic Deploy
+```
+/opt/tomcat/bin/catalina.sh stop
 
 rm -rf /opt/tomcat/webapps/stackexchange2twitter.war
 rm -rf /opt/tomcat/webapps/stackexchange2twitter
