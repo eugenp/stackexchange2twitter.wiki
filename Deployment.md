@@ -1,4 +1,3 @@
-
 # Setup Environment
 - [Deployment on Ubuntu](https://github.com/eugenp/REST/wiki/Deployment-on-Ubuntu)
 - [Setup Maven](https://github.com/eugenp/REST/wiki/Setup:-Maven)
@@ -7,5 +6,14 @@
 
 # Very basic deploy
 ```
+cd /opt/git/java-stackexchange/
+git pull
+/opt/maven/bin/mvn clean install
+
+cd /opt/git/stackexchange2twitter/
+git pull
+/opt/maven/bin/mvn clean install
+
+rm -Rf /opt/tomcat/webapps/stackexchange2twitter.war
 cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.1-SNAPSHOT.war /opt/tomcat/webapps/stackexchange2twitter.war
 ```
