@@ -16,10 +16,14 @@ cd /opt/git/stackexchange2twitter/
 git pull
 /opt/maven/bin/mvn clean install
 
-rm -Rf /opt/tomcat/webapps/stackexchange2twitter.war
-cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.1-SNAPSHOT.war /opt/tomcat/webapps/stackexchange2twitter.war
+rm -rf /opt/tomcat/webapps/stackexchange2twitter.war
+rm -rf /opt/tomcat/webapps/stackexchange2twitter
+rm -rf /opt/tomcat/work/Catalina/localhost/stackexchange2twitter/
 
 echo "" > /opt/tomcat/logs/catalina.out
+
+cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.1-SNAPSHOT.war /opt/tomcat/webapps/stackexchange2twitter.war
+
 /opt/tomcat/bin/catalina.sh start
 cd /opt/tomcat/logs/
 
