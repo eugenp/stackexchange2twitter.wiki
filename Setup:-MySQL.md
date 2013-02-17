@@ -4,7 +4,7 @@ Setup: MySQL
 `sudo apt-get install -y mysql-server`
 
 
-## Create user
+## Create user,schema, privileges
 ```
 mysql -u root -p
 
@@ -14,3 +14,9 @@ CREATE schema if not exists stackexchange_prod;
 
 GRANT ALL ON *.* TO stackUser;
 ``` 
+
+## Verify
+```
+mysql -u stackUser -p
+...
+```
