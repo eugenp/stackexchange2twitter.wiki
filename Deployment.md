@@ -40,5 +40,5 @@ cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.1-SNAPSHOT.war 
 /opt/tomcat/bin/catalina.sh start
 cd /opt/tomcat/logs/
 
-echo "Done"
+tail -f catalina.out
 ```
