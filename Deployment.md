@@ -28,6 +28,7 @@ echo "Done"
 ## Basic Deploy
 ```
 /opt/tomcat/bin/catalina.sh stop
+sleep 1
 
 rm -rf /opt/tomcat/webapps/stackexchange2twitter.war
 rm -rf /opt/tomcat/webapps/stackexchange2twitter
