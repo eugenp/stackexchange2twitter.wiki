@@ -1,4 +1,4 @@
-Deployment
+Build and Deploy instructions
 
 ## Initial Setup
 - [Deployment on Ubuntu](https://github.com/eugenp/REST/wiki/Deployment-on-Ubuntu)
