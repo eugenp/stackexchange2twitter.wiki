@@ -6,8 +6,8 @@ Deployment
 - [Setup Tomcat](https://github.com/eugenp/REST/wiki/Setup:-Tomcat)
 
 ```
-mkdir -p /var/log/stackexchange/
-sudo chown -Rf charlie:charlie /var/log/stackexchange/
+sudo mkdir -p /var/log/stackexchange/
+sudo chown -Rf ubuntu:ubuntu /var/log/stackexchange/
 ```
 
 ## Basic Build
@@ -19,6 +19,8 @@ git pull
 cd /opt/git/stackexchange2twitter/
 git pull
 /opt/maven/bin/mvn clean install
+
+echo "Done"
 ```
 
 ## Basic Deploy
