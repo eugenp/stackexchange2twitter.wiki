@@ -4,6 +4,8 @@ Deployment
 - [Deployment on Ubuntu](https://github.com/eugenp/REST/wiki/Deployment-on-Ubuntu)
 - [Setup Maven](https://github.com/eugenp/REST/wiki/Setup:-Maven)
 - [Setup Tomcat](https://github.com/eugenp/REST/wiki/Setup:-Tomcat)
+- [Setup MySQL](https://github.com/eugenp/REST/wiki/Setup:-MySQL)
+
 
 ```
 sudo mkdir -p /var/log/stackexchange/
