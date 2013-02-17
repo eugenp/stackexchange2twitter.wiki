@@ -1,8 +1,13 @@
-# Setup Environment
+
+# Initial Setup
 - [Deployment on Ubuntu](https://github.com/eugenp/REST/wiki/Deployment-on-Ubuntu)
 - [Setup Maven](https://github.com/eugenp/REST/wiki/Setup:-Maven)
 - [Setup Tomcat](https://github.com/eugenp/REST/wiki/Setup:-Tomcat)
 
+```
+mkdir -p /var/log/stackexchange/
+sudo chown -Rf charlie:charlie /var/log/stackexchange/
+```
 
 # Basic Build
 ```
