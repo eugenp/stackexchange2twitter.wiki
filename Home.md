@@ -1,3 +1,3 @@
-Initial documentation for using the stackexchange to twitter project: 
+Initial documentation for using the **Stackexchange to Twitter** project: 
 
 - **[[Deployment]]**
