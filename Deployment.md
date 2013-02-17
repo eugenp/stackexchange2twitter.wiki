@@ -4,7 +4,7 @@ Build and Deploy instructions
 - [Deployment on Ubuntu](https://github.com/eugenp/REST/wiki/Deployment-on-Ubuntu)
 - [Setup Maven](https://github.com/eugenp/REST/wiki/Setup:-Maven)
 - [Setup Tomcat](https://github.com/eugenp/REST/wiki/Setup:-Tomcat)
-- [Setup MySQL](https://github.com/eugenp/REST/wiki/Setup:-MySQL)
+- [Setup MySQL](https://github.com/eugenp/stackexchange2twitter/wiki/Setup:-MySQL)
 
 
 ```
