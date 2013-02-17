@@ -1,1 +1,3 @@
-Welcome to the stackexchange2twitter wiki!
+Initial documentation for using the stackexchange to twitter project: 
+
+[[Deployment]]
