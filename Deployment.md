@@ -16,11 +16,11 @@ sudo chown -Rf ubuntu:ubuntu /var/log/stackexchange/
 ```
 cd /opt/git/java-stackexchange/
 git pull
-/opt/maven/bin/mvn clean install
+/opt/maven/bin/mvn clean install -Dmaven.test.skip=true
 
 cd /opt/git/stackexchange2twitter/
 git pull
-/opt/maven/bin/mvn clean install
+/opt/maven/bin/mvn clean install -Dmaven.test.skip=true
 
 echo "Done"
 ```
