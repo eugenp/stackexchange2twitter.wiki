@@ -14,6 +14,7 @@ sudo chown -Rf ubuntu:ubuntu /var/log/stackexchange/
 sudo mkdir -p /opt/stack/
 sudo chown -Rf ubuntu:ubuntu /opt/stack/
 touch /opt/stack/twitter.properties
+echo "TODO: fill in this properties file with the right credentials for the twitter apps"
 ```
 
 ## Basic Build
