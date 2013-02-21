@@ -10,6 +10,10 @@ Build and Deploy instructions
 ```
 sudo mkdir -p /var/log/stackexchange/
 sudo chown -Rf ubuntu:ubuntu /var/log/stackexchange/
+
+sudo mkdir -p /opt/stack/
+sudo chown -Rf ubuntu:ubuntu /opt/stack/
+touch /opt/stack/twitter.properties
 ```
 
 ## Basic Build
