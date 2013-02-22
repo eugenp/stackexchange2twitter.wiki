@@ -20,10 +20,12 @@ echo "TODO: fill in this properties file with the right credentials for the twit
 ## Basic Build
 ```
 cd /opt/git/java-stackexchange/
+rm -rf cd /opt/git/java-stackexchange/target
 git pull
 /opt/maven/bin/mvn clean install -Dmaven.test.skip=true
 
 cd /opt/git/stackexchange2twitter/
+rm -rf cd /opt/git/stackexchange2twitter/target
 git pull
 /opt/maven/bin/mvn clean install -Dmaven.test.skip=true
 
