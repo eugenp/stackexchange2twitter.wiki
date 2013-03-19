@@ -32,6 +32,15 @@ git pull
 echo "Done"
 ```
 
+
+# Cleanup
+```
+/opt/tomcat/bin/catalina.sh stop
+sleep 1
+echo "" > /opt/tomcat/logs/catalina.out
+```
+
+
 ## Basic Deploy
 ```
 /opt/tomcat/bin/catalina.sh stop
@@ -46,7 +55,5 @@ echo "" > /opt/tomcat/logs/catalina.out
 cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.1-SNAPSHOT.war /opt/tomcat/webapps/stackexchange2twitter.war
 
 /opt/tomcat/bin/catalina.sh start
-cd /opt/tomcat/logs/
-
-tail -f catalina.out
+tail -f /opt/tomcat/logs/catalina.out
 ```
