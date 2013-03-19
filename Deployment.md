@@ -38,6 +38,7 @@ echo "Done"
 /opt/tomcat/bin/catalina.sh stop
 sleep 1
 echo "" > /opt/tomcat/logs/catalina.out
+echo "" > /var/log/stackexchange/stack.log
 ```
 
 
