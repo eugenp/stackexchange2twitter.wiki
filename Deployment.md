@@ -8,11 +8,12 @@ Build and Deploy instructions
 
 
 ```
+user=ubuntu
 sudo mkdir -p /var/log/stackexchange/
-sudo chown -Rf ubuntu:ubuntu /var/log/stackexchange/
+sudo chown -Rf $user:$user /var/log/stackexchange/
 
 sudo mkdir -p /opt/stack/
-sudo chown -Rf ubuntu:ubuntu /opt/stack/
+sudo chown -Rf $user:$user /opt/stack/
 touch /opt/stack/twitter.properties
 echo "TODO: fill in this properties file with the right credentials for the twitter apps"
 ```
