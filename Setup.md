@@ -6,7 +6,7 @@
 - run `SetupBackupIntegrationTest`
 - copy paste the output into `setup.properties`
 - activate setup in the `setup.properties`: 
-`setup.do=false`
+`setup.do=true`
 
 
 ### Reproduce production tweet
