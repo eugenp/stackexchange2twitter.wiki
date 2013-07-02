@@ -1,4 +1,6 @@
 This is a list of **all twitter accounts** managed by this project. 
+Most of these will publish **two tweets each day**, mostly from the top questions **on StackOverflow** (and other StackExchange sites). 
+(**ONGOING WORK**): Some of these will also publish an additional tweet from other sources (such as hashtags on Twitter or Google Plus), based on data mining algorithms (Mahout based)
 
 Focused on specific **programming languages**: 
 - [@JavaTopSO](https://twitter.com/JavaTopSO)
