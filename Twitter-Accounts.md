@@ -1,4 +1,3 @@
-
 All Twitter Accounts: 
 
 - [@BestOfCloud](https://twitter.com/BestOfCloud)
@@ -12,50 +11,40 @@ All Twitter Accounts:
 - [@BestJSON](https://twitter.com/BestJSON)
 - [@BestOfJava](https://twitter.com/BestOfJava)
 - [@BestSQL](https://twitter.com/BestSQL)
+- [@BestNoSQL](https://twitter.com/BestNoSQL)
+- [@RegexDaily](https://twitter.com/RegexDaily)
+- [@BestPHP](https://twitter.com/BestPHP)
+- [@PythonDaily](https://twitter.com/PythonDaily)
 
-[@BestOfCloud]()
-https://twitter.com/BestNoSQL 
-[@BestOfCloud]()
-https://twitter.com/RegexDaily
-[@BestOfCloud]()
-https://twitter.com/BestPHP
-[@BestOfCloud]()
-https://twitter.com/PythonDaily
+[@BestAWS](https://twitter.com/BestAWS)
+[@BestJavaScript](https://twitter.com/BestJavaScript)
+[@PerlDaily](https://twitter.com/PerlDaily)
+[@ObjectiveCDaily](https://twitter.com/ObjectiveCDaily)
+[@iOSdigest](https://twitter.com/iOSdigest)
+[@ServerFaultBest](https://twitter.com/ServerFaultBest)
+[@AskUbuntuBest](https://twitter.com/AskUbuntuBest)
 
-https://twitter.com/BestAWS
-
-https://twitter.com/BestJavaScript
-
-https://twitter.com/PerlDaily
-
-https://twitter.com/ObjectiveCDaily
-
-https://twitter.com/iOSdigest
-
-https://twitter.com/ServerFaultBest
-
-https://twitter.com/AskUbuntuBest
-
+[@PythonDaily]()
 https://twitter.com/BestBash
-
+[@PythonDaily]()
 https://twitter.com/SpringAtSO
-
+[@PythonDaily]()
 https://twitter.com/JavaTopSO
-
+[@PythonDaily]()
 https://twitter.com/BestClojure
-
+[@PythonDaily]()
 https://twitter.com/BestScala
-
+[@PythonDaily]()
 https://twitter.com/RESTDaily
-
+[@PythonDaily]()
 https://twitter.com/jQueryDaily
-
+[@PythonDaily]()
 https://twitter.com/BestEclipse
-
+[@PythonDaily]()
 https://twitter.com/BestGit 
-
+[@PythonDaily]()
 https://twitter.com/BestMaven
-
+[@PythonDaily]()
 https://twitter.com/BestJPA
-
+[@PythonDaily]()
 https://twitter.com/BestAlgorithms
