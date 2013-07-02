@@ -1,22 +1,22 @@
 This is a list of **all twitter accounts** managed by this project. 
 
 Focused on specific **programming languages**: 
+- [@JavaTopSO](https://twitter.com/JavaTopSO)
 - [@BestOfRuby](https://twitter.com/BestOfRuby)
-- [@BestOfJava](https://twitter.com/BestOfJava)
 - [@BestPHP](https://twitter.com/BestPHP)
 - [@BestJavaScript](https://twitter.com/BestJavaScript)
 - [@PerlDaily](https://twitter.com/PerlDaily)
 - [@ObjectiveCDaily](https://twitter.com/ObjectiveCDaily)
-- [@JavaTopSO](https://twitter.com/JavaTopSO)
 - [@BestClojure](https://twitter.com/BestClojure)
 - [@BestScala](https://twitter.com/BestScala)
 - [@PythonDaily](https://twitter.com/PythonDaily)
 - [@LispDaily](https://twitter.com/LispDaily)
+- [@BestOfJava](https://twitter.com/BestOfJava)
 
 Focused on specific **frameworks, products and tools**: 
+- **[@SpringAtSO](https://twitter.com/SpringAtSO)**
 - [@LandOfWordpress](https://twitter.com/LandOfWordpress)
 - [@BestRubyOnRails](https://twitter.com/BestRubyOnRails)
-- [@SpringAtSO](https://twitter.com/SpringAtSO)
 - [@jQueryDaily](https://twitter.com/jQueryDaily)
 - [@BestEclipse](https://twitter.com/BestEclipse)
 - [@BestAWS](https://twitter.com/BestAWS)
@@ -25,7 +25,7 @@ Focused on specific **frameworks, products and tools**:
 - [@BestMaven](https://twitter.com/BestMaven)
 - [@BestJPA](https://twitter.com/BestJPA)
 
-General: 
+**General**: 
 - [@BestOfCloud](https://twitter.com/BestOfCloud)
 - [@BestOfSecurity](https://twitter.com/BestOfSecurity)
 - [@GoogleDigest](https://twitter.com/GoogleDigest)
