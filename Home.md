@@ -19,3 +19,4 @@ The Twitter Accounts managed by this project - [[Twitter Accounts]].
 ## Other Resources
 - [[Deployment]]
 - [[ Process - New Account]]
+- [[ Process - Setup]]
