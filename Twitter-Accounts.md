@@ -1,21 +1,18 @@
-[@BestOfCloud](https://twitter.com/BestOfCloud)
-[@BestOfSecurity](https://twitter.com/BestOfSecurity)
-[@GoogleDigest](https://twitter.com/GoogleDigest)
-[@LandOfWordpress](https://twitter.com/LandOfWordpress)
-[@InTheAppleWorld](https://twitter.com/InTheAppleWorld)
 
-[@BestOfCloud]()
-https://twitter.com/BestRubyOnRails
-[@BestOfCloud]()
-https://twitter.com/LispDaily
-[@BestOfCloud]()
-https://twitter.com/BestOfRuby
-[@BestOfCloud]()
-https://twitter.com/BestJSON
-[@BestOfCloud]()
-https://twitter.com/BestOfJava
-[@BestOfCloud]()
-https://twitter.com/BestSQL 
+All Twitter Accounts: 
+
+- [@BestOfCloud](https://twitter.com/BestOfCloud)
+- [@BestOfSecurity](https://twitter.com/BestOfSecurity)
+- [@GoogleDigest](https://twitter.com/GoogleDigest)
+- [@LandOfWordpress](https://twitter.com/LandOfWordpress)
+- [@InTheAppleWorld](https://twitter.com/InTheAppleWorld)
+- [@BestRubyOnRails](https://twitter.com/BestRubyOnRails)
+- [@LispDaily](https://twitter.com/LispDaily)
+- [@BestOfRuby](https://twitter.com/BestOfRuby)
+- [@BestJSON](https://twitter.com/BestJSON)
+- [@BestOfJava](https://twitter.com/BestOfJava)
+- [@BestSQL](https://twitter.com/BestSQL)
+
 [@BestOfCloud]()
 https://twitter.com/BestNoSQL 
 [@BestOfCloud]()
