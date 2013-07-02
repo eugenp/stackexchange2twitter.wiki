@@ -15,36 +15,22 @@ All Twitter Accounts:
 - [@RegexDaily](https://twitter.com/RegexDaily)
 - [@BestPHP](https://twitter.com/BestPHP)
 - [@PythonDaily](https://twitter.com/PythonDaily)
-
-[@BestAWS](https://twitter.com/BestAWS)
-[@BestJavaScript](https://twitter.com/BestJavaScript)
-[@PerlDaily](https://twitter.com/PerlDaily)
-[@ObjectiveCDaily](https://twitter.com/ObjectiveCDaily)
-[@iOSdigest](https://twitter.com/iOSdigest)
-[@ServerFaultBest](https://twitter.com/ServerFaultBest)
-[@AskUbuntuBest](https://twitter.com/AskUbuntuBest)
-
-[@PythonDaily]()
-https://twitter.com/BestBash
-[@PythonDaily]()
-https://twitter.com/SpringAtSO
-[@PythonDaily]()
-https://twitter.com/JavaTopSO
-[@PythonDaily]()
-https://twitter.com/BestClojure
-[@PythonDaily]()
-https://twitter.com/BestScala
-[@PythonDaily]()
-https://twitter.com/RESTDaily
-[@PythonDaily]()
-https://twitter.com/jQueryDaily
-[@PythonDaily]()
-https://twitter.com/BestEclipse
-[@PythonDaily]()
-https://twitter.com/BestGit 
-[@PythonDaily]()
-https://twitter.com/BestMaven
-[@PythonDaily]()
-https://twitter.com/BestJPA
-[@PythonDaily]()
-https://twitter.com/BestAlgorithms
+- [@BestAWS](https://twitter.com/BestAWS)
+- [@BestJavaScript](https://twitter.com/BestJavaScript)
+- [@PerlDaily](https://twitter.com/PerlDaily)
+- [@ObjectiveCDaily](https://twitter.com/ObjectiveCDaily)
+- [@iOSdigest](https://twitter.com/iOSdigest)
+- [@ServerFaultBest](https://twitter.com/ServerFaultBest)
+- [@AskUbuntuBest](https://twitter.com/AskUbuntuBest)
+- [@BestBash](https://twitter.com/BestBash)
+- [@SpringAtSO](https://twitter.com/SpringAtSO)
+- [@JavaTopSO](https://twitter.com/JavaTopSO)
+- [@BestClojure](https://twitter.com/BestClojure)
+- [@BestScala](https://twitter.com/BestScala)
+- [@RESTDaily](https://twitter.com/RESTDaily)
+- [@jQueryDaily](https://twitter.com/jQueryDaily)
+- [@BestEclipse](https://twitter.com/BestEclipse)
+- [@BestGit](https://twitter.com/BestGit)
+- [@BestMaven](https://twitter.com/BestMaven)
+- [@BestJPA](https://twitter.com/BestJPA)
+- [@BestAlgorithms](https://twitter.com/BestAlgorithms)
