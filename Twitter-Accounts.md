@@ -16,6 +16,8 @@ Focused on specific **programming languages**:
 - [@PythonDaily](https://twitter.com/PythonDaily)
 - [@LispDaily](https://twitter.com/LispDaily)
 - [@BestOfJava](https://twitter.com/BestOfJava)
+- [@BestOfJava](https://twitter.com/BestOfJava)
+- [@AspnetDaily](https://twitter.com/AspnetDaily)
 
 Focused on specific **frameworks, products and tools**: 
 - **[@SpringAtSO](https://twitter.com/SpringAtSO)**
@@ -28,6 +30,12 @@ Focused on specific **frameworks, products and tools**:
 - [@BestGit](https://twitter.com/BestGit)
 - [@BestMaven](https://twitter.com/BestMaven)
 - [@BestJPA](https://twitter.com/BestJPA)
+- [@MysqlDaily](https://twitter.com/MysqlDaily)
+- [@BestJSP](https://twitter.com/BestJSP)
+- [@BestOfCocoa](https://twitter.com/BestOfCocoa)
+- [@HTMLdaily](https://twitter.com/HTMLdaily)
+- [@BestOfHTML5](https://twitter.com/BestOfHTML5)
+- [@DjangoDaily](https://twitter.com/DjangoDaily)
 
 **General**: 
 - [@BestOfCloud](https://twitter.com/BestOfCloud)
@@ -43,3 +51,7 @@ Focused on specific **frameworks, products and tools**:
 - [@BestAlgorithms](https://twitter.com/BestAlgorithms)
 - [@ServerFaultBest](https://twitter.com/ServerFaultBest)
 - [@AskUbuntuBest](https://twitter.com/AskUbuntuBest)
+- [@FacebookDigest](https://twitter.com/FacebookDigest)
+- [@MathDaily](https://twitter.com/MathDaily)
+- [@ParsingDaily](https://twitter.com/ParsingDaily)
+- [@BestOfLinux](https://twitter.com/BestOfLinux)
