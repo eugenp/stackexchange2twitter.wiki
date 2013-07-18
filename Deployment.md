@@ -36,6 +36,10 @@ echo "Done"
 
 # Cleanup
 ```
+export JAVA_OPTS="-Xms512m -Xmx1024m -XX:MaxPermSize=768m"
+export JAVA_OPTIONS="-Xms512m -Xmx1024m -XX:MaxPermSize=768m"
+export CATALINA_OPTS="-Xms512m -Xmx1024m -XX:MaxPermSize=768m"
+
 /opt/tomcat/bin/catalina.sh stop
 sleep 1
 echo "" > /opt/tomcat/logs/catalina.out
