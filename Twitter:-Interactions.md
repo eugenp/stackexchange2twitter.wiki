@@ -1,4 +1,6 @@
 =====================
+This is an early breakdown of the types of tweets that are processed and the types of actions that are available for these. 
+The goal of this doc is to clearly separate and delimit the options so that better and clearer decisions may be taken by the system, based on these categories. 
 
 ## Types of Tweet
 ### No Mention
