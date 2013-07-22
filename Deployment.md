@@ -31,11 +31,8 @@ git pull
 /opt/maven/bin/mvn clean install -Dmaven.test.skip=true
 
 echo "Done"
-```
+echo "Cleanup"
 
-
-# Cleanup
-```
 export JAVA_OPTS="-Xmx500m"
 export JAVA_OPTIONS="-Xms500m"
 export CATALINA_OPTS="-Xms500m"
