@@ -6,6 +6,10 @@ Most of these will publish **two tweets each day**, mostly from the top question
 
 Focused on specific **programming languages**: 
 - [@JavaTopSO](https://twitter.com/JavaTopSO)
+
+<a href="http://twitter.com/kneath" class="twitter-follow-button" data-show-count="false">Follow @kneath</a>
+<script src="http://platform.twitter.com/widgets.js" type="text/javascript"/>
+
 - [@BestOfRuby](https://twitter.com/BestOfRuby)
 - [@BestPHP](https://twitter.com/BestPHP)
 - [@BestJavaScript](https://twitter.com/BestJavaScript)
