@@ -18,7 +18,47 @@ touch /opt/stack/twitter.properties
 echo "TODO: fill in this properties file with the right credentials for the twitter apps"
 ```
 
-##  Basic Build
+
+##  Basic Build - **small** instance
+```
+rm -rf /opt/git/java-stackexchange/target/
+cd /opt/git/java-stackexchange/
+git pull
+/opt/maven/bin/mvn clean install -Dmaven.test.skip=true
+
+rm -rf /opt/git/stackexchange2twitter/target
+cd /opt/git/stackexchange2twitter/
+git pull
+/opt/maven/bin/mvn clean install -Dmaven.test.skip=true
+
+echo "Done"
+echo "Cleanup"
+
+export JAVA_OPTS="-Xmx1024m -XX:MaxPermSize=256m"
+export JAVA_OPTIONS="-Xmx1024m -XX:MaxPermSize=256m"
+export CATALINA_OPTS="-Xmx1024m -XX:MaxPermSize=256m"
+
+/opt/tomcat/bin/catalina.sh stop
+sleep 1
+echo "" > /opt/tomcat/logs/catalina.out
+echo "" > /var/log/stackexchange/stack.log
+
+/opt/tomcat/bin/catalina.sh stop
+sleep 1
+
+rm -rf /opt/tomcat/webapps/stackexchange2twitter.war
+rm -rf /opt/tomcat/webapps/stackexchange2twitter
+rm -rf /opt/tomcat/work/Catalina/localhost/stackexchange2twitter/
+
+echo "" > /opt/tomcat/logs/catalina.out
+
+cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.4.0-SNAPSHOT.war /opt/tomcat/webapps/stackexchange2twitter.war
+
+/opt/tomcat/bin/catalina.sh start
+tail -f /opt/tomcat/logs/catalina.out
+```
+
+##  Basic Build - micro instance
 ```
 rm -rf /opt/git/java-stackexchange/target/
 cd /opt/git/java-stackexchange/
