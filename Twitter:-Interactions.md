@@ -2,18 +2,19 @@
 This is an early breakdown of the **types of tweets** that are processed and the **types of actions** that are available for these. 
 The goal of this doc is to clearly separate and delimit the options so that better and clearer decisions may be taken by the system, based on these categories. 
 
-## Types of Tweet
-### No Mention
+## Types of Tweet by Mention
+### Tweet with No Mention
 - **type1**: simple tweet: 
 `text` + `link`
 
 
-### with Mention
+### Tweet with Mention (of `aUser`)
 - **type 2**: tweet containing an organic mention: 
-`Cool article by @someuser` ++ `text` + `link`
+`Cool article by @aUser` ++ `text` + `link`
+`Check out this stuff by @aUser` + `text` + `link`
 
-- **type 3**: tweet containing an retweet mention: 
-`RT @someuser:` + `text` + `link` 
+- **type 3**: tweet containing a retweet mention: 
+`RT @aUser:` + `text` + `link` 
 
 
 ## Types of Action 
