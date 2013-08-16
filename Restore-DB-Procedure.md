@@ -7,3 +7,6 @@
 
 - run the `CleanTextOfRetweetsUpgrader`: <br/>
 `setup.upgrade.cleanretweettext.do`
+
+- run the `RecreateMissingRetweetsUpgrader`: <br/>
+`setup.upgrade.retweetmissing.do`
