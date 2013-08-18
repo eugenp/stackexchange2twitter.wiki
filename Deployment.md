@@ -39,7 +39,8 @@ export JAVA_OPTIONS="-Xmx1024m -XX:MaxPermSize=256m"
 export CATALINA_OPTS="-Xmx1024m -XX:MaxPermSize=256m"
 
 /opt/tomcat/bin/catalina.sh stop
-sleep 1
+sleep 2
+ps xu | awk '/[t]omcat/{print $2}' | xargs kill -9
 echo "" > /opt/tomcat/logs/catalina.out
 echo "" > /var/log/stackexchange/stack.log
 
@@ -78,7 +79,9 @@ export JAVA_OPTIONS="-Xms500m"
 export CATALINA_OPTS="-Xms500m"
 
 /opt/tomcat/bin/catalina.sh stop
-sleep 1
+sleep 2
+ps xu | awk '/[t]omcat/{print $2}' | xargs kill -9
+
 echo "" > /opt/tomcat/logs/catalina.out
 echo "" > /var/log/stackexchange/stack.log
 
