@@ -19,6 +19,12 @@ echo "TODO: fill in this properties file with the right credentials for the twit
 ```
 
 
+## Further Configuration
+`s3cmd --configure`
+// configure access to S3
+
+
+
 ##  Basic Build - **small** instance
 ```
 rm -rf /opt/git/java-stackexchange/target/
