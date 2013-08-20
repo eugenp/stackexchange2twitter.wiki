@@ -21,7 +21,7 @@
 ## Other Resources
 - [Deployment](https://github.com/eugenp/stackexchange2twitter/wiki/Deployment)
 - [Process - New Account](https://github.com/eugenp/stackexchange2twitter/wiki/Process---New-Account)
-- [Process - Setup](https://github.com/eugenp/stackexchange2twitter/wiki/Process---Setup)
+- [Restore DB Procedure](https://github.com/eugenp/stackexchange2twitter/wiki/Restore-DB-Procedure)
 
 
 - [**the CI on cloudbees**](https://rest-security.ci.cloudbees.com/view/twitter/)
