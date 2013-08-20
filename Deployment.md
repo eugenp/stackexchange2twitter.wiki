@@ -22,6 +22,11 @@ echo "TODO: fill in this properties file with the right credentials for the twit
 ## Further Configuration
 `s3cmd --configure`
 // configure access to S3
+- add cron for DB backup: 
+```
+crontab -e
+0 0,4,8,12,16,20 * * * /opt/git/stackexchange2twitter/src/main/resources/backup.sh
+```
 
 
 
