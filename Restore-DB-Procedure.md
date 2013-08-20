@@ -1,9 +1,8 @@
 # Restore DB work
 
+### Get and restore `prod` DB locally
 - get the latest DB backup [from S3](https://console.aws.amazon.com/s3/home?region=us-east-1)
-
-- activate **maintanance mode**: <br/>
-`mode.maintainance=true`
+- import it locally
 
 
 ### Retweets - clean text with latest text cleaning mechanism
@@ -19,3 +18,8 @@
 ### Stack Questions - recreate missing
 - run the `RecreateMissingQuestionTweetsUpgrader`:  <br/>
 `RecreateMissingQuestionTweetsUpgraderLiveManualTest`
+
+
+### Additional Notes
+- activate **maintanance mode**: <br/>
+`mode.maintainance=true`
