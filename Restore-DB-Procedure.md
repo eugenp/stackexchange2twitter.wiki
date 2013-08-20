@@ -1,12 +1,21 @@
 # Restore DB work
 
-- from the last DB backup
+- get the latest DB backup [from S3](https://console.aws.amazon.com/s3/home?region=us-east-1)
 
 - activate **maintanance mode**: <br/>
 `mode.maintainance=true`
 
+
+### Retweets - clean text with latest text cleaning mechanism
 - run the `CleanTextOfRetweetsUpgrader`: <br/>
 `setup.upgrade.cleanretweettext.do`
 
+
+### Retweets - recreate missing
 - run the `RecreateMissingRetweetsUpgrader`: <br/>
 `setup.upgrade.retweetmissing.do`
+
+
+### Stack Questions - recreate missing
+- run the `RecreateMissingQuestionTweetsUpgrader`:  <br/>
+`RecreateMissingQuestionTweetsUpgraderLiveManualTest`
