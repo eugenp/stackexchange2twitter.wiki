@@ -14,9 +14,9 @@
 
 
 ### Retweets - recreate missing
-- run the `RecreateMissingRetweetsUpgraderLiveManualTest`: <br/>
+- run the `RecreateMissingRetweetsUpgrader`: <br/>
 -- locally: <br/>
-`CleanTextOfRetweetsUpgraderManualTest` <br/>
+`RecreateMissingRetweetsUpgraderLiveManualTest` <br/>
 -- on live: <br/>
 `setup.upgrade.retweetmissing.do`
 
