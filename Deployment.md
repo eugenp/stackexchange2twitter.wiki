@@ -64,7 +64,7 @@ rm -rf /opt/tomcat/work/Catalina/localhost/stackexchange2twitter/
 
 echo "" > /opt/tomcat/logs/catalina.out
 
-cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.4.0-SNAPSHOT.war /opt/tomcat/webapps/stackexchange2twitter.war
+cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.5.0-SNAPSHOT.war /opt/tomcat/webapps/stackexchange2twitter.war
 
 /opt/tomcat/bin/catalina.sh start
 tail -f /opt/tomcat/logs/catalina.out
@@ -105,7 +105,7 @@ rm -rf /opt/tomcat/work/Catalina/localhost/stackexchange2twitter/
 
 echo "" > /opt/tomcat/logs/catalina.out
 
-cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.4.0-SNAPSHOT.war /opt/tomcat/webapps/stackexchange2twitter.war
+cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.5.0-SNAPSHOT.war /opt/tomcat/webapps/stackexchange2twitter.war
 
 /opt/tomcat/bin/catalina.sh start
 tail -f /opt/tomcat/logs/catalina.out
