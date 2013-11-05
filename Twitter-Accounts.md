@@ -36,11 +36,14 @@ Focused on specific **frameworks, products and tools**:
 - [@BestMaven](https://twitter.com/BestMaven)
 - [@BestJPA](https://twitter.com/BestJPA)
 - [@BestJSP](https://twitter.com/BestJSP)
+- [@BestWPF](https://twitter.com/BestWPF)
 - [@BestOfCocoa](https://twitter.com/BestOfCocoa)
 - [@BestOfHTML5](https://twitter.com/BestOfHTML5)
 - [@DjangoDaily](https://twitter.com/DjangoDaily)
 - [@HTMLdaily](https://twitter.com/HTMLdaily)
 - [@HttpClient4](https://twitter.com/HttpClient4)
+- [@HadoopDaily](https://twitter.com/HadoopDaily)
+- [@HibernateDaily](https://twitter.com/HibernateDaily)
 - [@iOSdigest](https://twitter.com/iOSdigest)
 - [@jQueryDaily](https://twitter.com/jQueryDaily) **(~200)**
 - [@LandOfWordpress](https://twitter.com/LandOfWordpress)
@@ -53,6 +56,7 @@ Focused on specific **frameworks, products and tools**:
 - [@CryptoFact](https://twitter.com/CryptoFact)
 - [@MathDaily](https://twitter.com/MathDaily)
 - [@ParsingDaily](https://twitter.com/ParsingDaily)
+- [@PerformanceTip](https://twitter.com/PerformanceTip)
 - [@RegexDaily](https://twitter.com/RegexDaily)
 
 
@@ -65,20 +69,15 @@ Focused on specific **frameworks, products and tools**:
 - [@BestSQL](https://twitter.com/BestSQL)
 - [@BestNoSQL](https://twitter.com/BestNoSQL)
 - [@BestBash](https://twitter.com/BestBash)
-- [@RESTDaily](https://twitter.com/RESTDaily)
+- [@RESTDaily](https://twitter.com/RESTDaily) **(~200)**
 - [@ServerFaultBest](https://twitter.com/ServerFaultBest)
 - [@AskUbuntuBest](https://twitter.com/AskUbuntuBest)
 - [@FacebookDigest](https://twitter.com/FacebookDigest)
 - [@BestOfLinux](https://twitter.com/BestOfLinux)
-
 - [@BestOfCss](https://twitter.com/BestOfCss)
 - [@LandOfSeo](https://twitter.com/LandOfSeo)
 - [@BestXML](https://twitter.com/BestXML)
-- [@HadoopDaily](https://twitter.com/HadoopDaily)
-- [@BestWPF](https://twitter.com/BestWPF)
 - [@BestMultithread](https://twitter.com/BestMultithread)
-- [@HibernateDaily](https://twitter.com/HibernateDaily)
-- [@PerformanceTip](https://twitter.com/PerformanceTip)
-- [@JavaJobFact](https://twitter.com/JavaJobFact)
+
 
 
