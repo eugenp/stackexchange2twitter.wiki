@@ -30,9 +30,9 @@ Focused on specific **frameworks, products and tools**:
 - **[@SpringAtSO](https://twitter.com/SpringAtSO)**
 - [@AndroidFact](https://twitter.com/AndroidFact)
 - [@BestRubyOnRails](https://twitter.com/BestRubyOnRails)
-- [@BestEclipse](https://twitter.com/BestEclipse)
+- [@EclipseFacts](https://twitter.com/EclipseFacts)
 - [@BestAWS](https://twitter.com/BestAWS)
-- [@BestGit](https://twitter.com/BestGit)
+- [@BestGit](https://twitter.com/BestGit) **(~200)**
 - [@BestMaven](https://twitter.com/BestMaven)
 - [@BestJPA](https://twitter.com/BestJPA)
 - [@BestJSP](https://twitter.com/BestJSP)
@@ -42,7 +42,7 @@ Focused on specific **frameworks, products and tools**:
 - [@HTMLdaily](https://twitter.com/HTMLdaily)
 - [@HttpClient4](https://twitter.com/HttpClient4)
 - [@iOSdigest](https://twitter.com/iOSdigest)
-- [@jQueryDaily](https://twitter.com/jQueryDaily)
+- [@jQueryDaily](https://twitter.com/jQueryDaily) **(~200)**
 - [@LandOfWordpress](https://twitter.com/LandOfWordpress)
 - [@MysqlDaily](https://twitter.com/MysqlDaily)
 
@@ -79,7 +79,7 @@ Focused on specific **frameworks, products and tools**:
 - [@BestMultithread](https://twitter.com/BestMultithread)
 
 - [@HibernateDaily](https://twitter.com/HibernateDaily)
-- [@EclipseFacts](https://twitter.com/EclipseFacts)
+
 - [@SpringTip](https://twitter.com/SpringTip)
 - [@SpringFact](https://twitter.com/SpringFact)
 - [@PerformanceTip](https://twitter.com/PerformanceTip)
