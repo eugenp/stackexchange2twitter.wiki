@@ -27,10 +27,7 @@ Focused on specific **programming languages**:
 
 
 Focused on specific **frameworks, products and tools**: 
-- [@SpringTip](https://twitter.com/SpringTip)
-- [@SpringFact](https://twitter.com/SpringFact)
-
-- **[@SpringAtSO](https://twitter.com/SpringAtSO)**
+- **[@SpringTip](https://twitter.com/SpringTip)** **(~500)**
 - [@AndroidFact](https://twitter.com/AndroidFact)
 - [@BestRubyOnRails](https://twitter.com/BestRubyOnRails)
 - [@EclipseFacts](https://twitter.com/EclipseFacts)
