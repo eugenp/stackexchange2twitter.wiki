@@ -27,6 +27,9 @@ Focused on specific **programming languages**:
 
 
 Focused on specific **frameworks, products and tools**: 
+- [@SpringTip](https://twitter.com/SpringTip)
+- [@SpringFact](https://twitter.com/SpringFact)
+
 - **[@SpringAtSO](https://twitter.com/SpringAtSO)**
 - [@AndroidFact](https://twitter.com/AndroidFact)
 - [@BestRubyOnRails](https://twitter.com/BestRubyOnRails)
@@ -49,7 +52,7 @@ Focused on specific **frameworks, products and tools**:
 
 **CS**: 
 - [@BestOfSecurity](https://twitter.com/BestOfSecurity)
-- [@BestAlgorithms](https://twitter.com/BestAlgorithms)
+- [@BestAlgorithms](https://twitter.com/BestAlgorithms) **(~300)**
 - [@CryptoFact](https://twitter.com/CryptoFact)
 - [@MathDaily](https://twitter.com/MathDaily)
 - [@ParsingDaily](https://twitter.com/ParsingDaily)
@@ -77,11 +80,7 @@ Focused on specific **frameworks, products and tools**:
 - [@HadoopDaily](https://twitter.com/HadoopDaily)
 - [@BestWPF](https://twitter.com/BestWPF)
 - [@BestMultithread](https://twitter.com/BestMultithread)
-
 - [@HibernateDaily](https://twitter.com/HibernateDaily)
-
-- [@SpringTip](https://twitter.com/SpringTip)
-- [@SpringFact](https://twitter.com/SpringFact)
 - [@PerformanceTip](https://twitter.com/PerformanceTip)
 - [@JavaJobFact](https://twitter.com/JavaJobFact)
 
