@@ -14,14 +14,13 @@ Focused on specific **programming languages**:
 - [@BestOfRuby](https://twitter.com/BestOfRuby)
 - [@BestPHP](https://twitter.com/BestPHP)
 - [@BestJavaScript](https://twitter.com/BestJavaScript)
-- [@ObjectiveCDaily](https://twitter.com/ObjectiveCDaily)
-- [@BestClojure](https://twitter.com/BestClojure)
-- [@BestScala](https://twitter.com/BestScala)
+- [@BestClojure](https://twitter.com/BestClojure) **(~300)**
+- [@BestScala](https://twitter.com/BestScala) **(~300)**
 - [@BestOfJava](https://twitter.com/BestOfJava)
-- [@BestOfJava](https://twitter.com/DotNetFact)
-- [@DotNetFact](https://twitter.com/BestOfJava)
-- [@JavaTopSO](https://twitter.com/JavaTopSO)
+- [@DotNetFact](https://twitter.com/DotNetFact)
+- [@JavaTopSO](https://twitter.com/JavaTopSO) **(~200)**
 - [@LispDaily](https://twitter.com/LispDaily)
+- [@ObjectiveCDaily](https://twitter.com/ObjectiveCDaily)
 - [@PerlDaily](https://twitter.com/PerlDaily)
 - [@PythonDaily](https://twitter.com/PythonDaily)
 
