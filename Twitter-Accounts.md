@@ -33,7 +33,7 @@ Focused on specific **frameworks, products and tools**:
 - [@EclipseFacts](https://twitter.com/EclipseFacts)
 - [@BestAWS](https://twitter.com/BestAWS)
 - [@BestGit](https://twitter.com/BestGit) **(~200)**
-- [@BestMaven](https://twitter.com/BestMaven)
+- [@MavenFact](https://twitter.com/MavenFact)
 - [@BestJPA](https://twitter.com/BestJPA)
 - [@BestJSP](https://twitter.com/BestJSP)
 - [@BestWPF](https://twitter.com/BestWPF)
@@ -51,7 +51,7 @@ Focused on specific **frameworks, products and tools**:
 
 
 **CS**: 
-- [@BestOfSecurity](https://twitter.com/BestOfSecurity)
+- [@SecurityFact](https://twitter.com/SecurityFact)
 - [@BestAlgorithms](https://twitter.com/BestAlgorithms) **(~300)**
 - [@CryptoFact](https://twitter.com/CryptoFact)
 - [@MathDaily](https://twitter.com/MathDaily)
@@ -73,11 +73,11 @@ Focused on specific **frameworks, products and tools**:
 - [@ServerFaultBest](https://twitter.com/ServerFaultBest)
 - [@AskUbuntuBest](https://twitter.com/AskUbuntuBest)
 - [@FacebookDigest](https://twitter.com/FacebookDigest)
-- [@BestOfLinux](https://twitter.com/BestOfLinux)
-- [@BestOfCss](https://twitter.com/BestOfCss)
+- [@LinuxFact](https://twitter.com/LinuxFact)
+- [@CssFact](https://twitter.com/CssFact)
 - [@LandOfSeo](https://twitter.com/LandOfSeo)
 - [@BestXML](https://twitter.com/BestXML)
-- [@BestMultithread](https://twitter.com/BestMultithread)
+- [@MultithreadFact](https://twitter.com/MultithreadFact)
 
 
 
