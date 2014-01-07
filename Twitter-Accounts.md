@@ -27,12 +27,12 @@ Focused on specific **programming languages**:
 
 
 Focused on specific **frameworks, products and tools**: 
-- **[@SpringTip](https://twitter.com/SpringTip)** **(~500)**
+- **[@SpringTip](https://twitter.com/SpringTip)** **(~600)**
 - [@AndroidFact](https://twitter.com/AndroidFact)
 - [@BestRubyOnRails](https://twitter.com/BestRubyOnRails)
 - [@EclipseFacts](https://twitter.com/EclipseFacts)
 - [@BestAWS](https://twitter.com/BestAWS)
-- [@BestGit](https://twitter.com/BestGit) **(~200)**
+- [@BestGit](https://twitter.com/BestGit) **(~300)**
 - [@MavenFact](https://twitter.com/MavenFact)
 - [@BestJPA](https://twitter.com/BestJPA)
 - [@BestJSP](https://twitter.com/BestJSP)
@@ -45,14 +45,14 @@ Focused on specific **frameworks, products and tools**:
 - [@HadoopDaily](https://twitter.com/HadoopDaily)
 - [@HibernateDaily](https://twitter.com/HibernateDaily)
 - [@iOSdigest](https://twitter.com/iOSdigest)
-- [@jQueryDaily](https://twitter.com/jQueryDaily) **(~200)**
+- [@jQueryDaily](https://twitter.com/jQueryDaily) **(~250)**
 - [@LandOfWordpress](https://twitter.com/LandOfWordpress)
 - [@MysqlDaily](https://twitter.com/MysqlDaily)
 
 
 **CS**: 
 - [@SecurityFact](https://twitter.com/SecurityFact)
-- [@BestAlgorithms](https://twitter.com/BestAlgorithms) **(~300)**
+- [@BestAlgorithms](https://twitter.com/BestAlgorithms) **(~400)**
 - [@CryptoFact](https://twitter.com/CryptoFact)
 - [@MathDaily](https://twitter.com/MathDaily)
 - [@ParsingDaily](https://twitter.com/ParsingDaily)
@@ -69,7 +69,7 @@ Focused on specific **frameworks, products and tools**:
 - [@BestSQL](https://twitter.com/BestSQL)
 - [@BestNoSQL](https://twitter.com/BestNoSQL)
 - [@BestBash](https://twitter.com/BestBash)
-- [@RESTDaily](https://twitter.com/RESTDaily) **(~200)**
+- [@RESTDaily](https://twitter.com/RESTDaily) **(~250)**
 - [@ServerFaultBest](https://twitter.com/ServerFaultBest)
 - [@AskUbuntuBest](https://twitter.com/AskUbuntuBest)
 - [@FacebookDigest](https://twitter.com/FacebookDigest)
