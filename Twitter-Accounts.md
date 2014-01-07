@@ -13,10 +13,10 @@ Focused on specific **programming languages**:
 - [@AspnetDaily](https://twitter.com/AspnetDaily)
 - [@BestOfRuby](https://twitter.com/BestOfRuby)
 - [@BestPHP](https://twitter.com/BestPHP)
-- [@BestJavaScript](https://twitter.com/BestJavaScript)
-- [@BestClojure](https://twitter.com/BestClojure) **(~300)**
-- [@BestScala](https://twitter.com/BestScala) **(~300)**
-- [@BestOfJava](https://twitter.com/BestOfJava)
+- [@ThinkJavaScript](https://twitter.com/ThinkJavaScript)
+- [@ClojureFact](https://twitter.com/ClojureFact) **(~300)**
+- [@ScalaFact](https://twitter.com/ScalaFact) **(~300)**
+- [@JavaFact](https://twitter.com/JavaFact)
 - [@DotNetFact](https://twitter.com/DotNetFact)
 - [@JavaTopSO](https://twitter.com/JavaTopSO) **(~200)**
 - [@LispDaily](https://twitter.com/LispDaily)
