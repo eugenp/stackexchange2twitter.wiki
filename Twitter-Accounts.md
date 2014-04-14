@@ -10,44 +10,44 @@ Most of these will publish **3-4 tweets each day**, from top questions **on Stac
 - several other smaller nieces that are not relevant for these accounts
 
 Focused on specific **programming languages**: 
-- [@AspnetDaily](https://twitter.com/AspnetDaily) **(~250)**
+- [@AspnetDaily](https://twitter.com/AspnetDaily) 
 - [@BestOfRuby](https://twitter.com/BestOfRuby)
-- [@BestPHP](https://twitter.com/BestPHP) **(~250)**
+- [@BestPHP](https://twitter.com/BestPHP) 
 - [@ThinkJavaScript](https://twitter.com/ThinkJavaScript) **(~450)**
 - [@ClojureFact](https://twitter.com/ClojureFact) **(~600)**
 - [@ScalaFact](https://twitter.com/ScalaFact) **(~700)**
 - [@JavaFact](https://twitter.com/JavaFact) **(~450)**
-- [@DotNetFact](https://twitter.com/DotNetFact) **(~250)**
+- [@DotNetFact](https://twitter.com/DotNetFact) 
 - [@JavaTopSO](https://twitter.com/JavaTopSO) **(~350)**
 - [@LispDaily](https://twitter.com/LispDaily) **(~350)**
 - [@ObjectiveCDaily](https://twitter.com/ObjectiveCDaily) **(~300)**
 - [@PerlDaily](https://twitter.com/PerlDaily) **(~300)**
-- [@PythonDaily](https://twitter.com/PythonDaily) **(~300)**
+- [@PythonDaily](https://twitter.com/PythonDaily) **(~600)**
 
 
 
 Focused on specific **frameworks, products and tools**: 
-- **[@SpringTip](https://twitter.com/SpringTip)** **(~600)**
+- **[@SpringTip](https://twitter.com/SpringTip)** **(~800)**
 - [@AndroidFact](https://twitter.com/AndroidFact)
-- [@BestRubyOnRails](https://twitter.com/BestRubyOnRails)
+- [@BestRubyOnRails](https://twitter.com/BestRubyOnRails) **(~350)**
 - [@EclipseFacts](https://twitter.com/EclipseFacts)
 - [@BestAWS](https://twitter.com/BestAWS)
-- [@BestGit](https://twitter.com/BestGit) **(~300)**
+- [@BestGit](https://twitter.com/BestGit) **(~450)**
 - [@MavenFact](https://twitter.com/MavenFact)
 - [@BestJPA](https://twitter.com/BestJPA)
 - [@BestJSP](https://twitter.com/BestJSP)
 - [@BestWPF](https://twitter.com/BestWPF)
 - [@BestOfCocoa](https://twitter.com/BestOfCocoa)
-- [@BestOfHTML5](https://twitter.com/BestOfHTML5)
+- [@BestOfHTML5](https://twitter.com/BestOfHTML5) **(~400)**
 - [@DjangoDaily](https://twitter.com/DjangoDaily)
 - [@HTMLdaily](https://twitter.com/HTMLdaily)
 - [@HttpClient4](https://twitter.com/HttpClient4)
-- [@HadoopDaily](https://twitter.com/HadoopDaily)
+- [@HadoopDaily](https://twitter.com/HadoopDaily) **(~400)**
 - [@HibernateDaily](https://twitter.com/HibernateDaily)
 - [@iOSdigest](https://twitter.com/iOSdigest)
-- [@jQueryDaily](https://twitter.com/jQueryDaily) **(~250)**
+- [@jQueryDaily](https://twitter.com/jQueryDaily) **(~350)**
 - [@LandOfWordpress](https://twitter.com/LandOfWordpress)
-- [@MysqlDaily](https://twitter.com/MysqlDaily)
+- [@MysqlDaily](https://twitter.com/MysqlDaily) **(~300)**
 
 
 **CS**: 
