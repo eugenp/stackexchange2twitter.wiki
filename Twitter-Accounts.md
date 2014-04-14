@@ -52,9 +52,9 @@ Focused on specific **frameworks, products and tools**:
 
 **CS**: 
 - [@SecurityFact](https://twitter.com/SecurityFact)
-- [@BestAlgorithms](https://twitter.com/BestAlgorithms) **(~400)**
-- [@CryptoFact](https://twitter.com/CryptoFact)
-- [@MathDaily](https://twitter.com/MathDaily)
+- [@BestAlgorithms](https://twitter.com/BestAlgorithms) **(~600)**
+- [@CryptoFact](https://twitter.com/CryptoFact) **(~350)**
+- [@MathDaily](https://twitter.com/MathDaily) **(~300)**
 - [@ParsingDaily](https://twitter.com/ParsingDaily)
 - [@PerformanceTip](https://twitter.com/PerformanceTip)
 - [@RegexDaily](https://twitter.com/RegexDaily)
@@ -66,10 +66,10 @@ Focused on specific **frameworks, products and tools**:
 - [@GoogleDigest](https://twitter.com/GoogleDigest)
 - [@InTheAppleWorld](https://twitter.com/InTheAppleWorld)
 - [@BestJSON](https://twitter.com/BestJSON)
-- [@BestSQL](https://twitter.com/BestSQL)
-- [@BestNoSQL](https://twitter.com/BestNoSQL)
+- [@BestSQL](https://twitter.com/BestSQL) **(~350)**
+- [@BestNoSQL](https://twitter.com/BestNoSQL) **(~300)**
 - [@BestBash](https://twitter.com/BestBash)
-- [@RESTDaily](https://twitter.com/RESTDaily) **(~250)**
+- [@RESTDaily](https://twitter.com/RESTDaily) **(~300)**
 - [@ServerFaultBest](https://twitter.com/ServerFaultBest)
 - [@AskUbuntuBest](https://twitter.com/AskUbuntuBest)
 - [@FacebookDigest](https://twitter.com/FacebookDigest)
