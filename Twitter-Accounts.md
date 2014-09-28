@@ -66,10 +66,10 @@ Focused on specific **frameworks, products and tools**:
 - [@GoogleDigest](https://twitter.com/GoogleDigest)
 - [@InTheAppleWorld](https://twitter.com/InTheAppleWorld)
 - [@BestJSON](https://twitter.com/BestJSON)
-- [@BestSQL](https://twitter.com/BestSQL) **(~350)**
-- [@BestNoSQL](https://twitter.com/BestNoSQL) **(~300)**
+- [@BestSQL](https://twitter.com/BestSQL) **(~450)**
+- [@BestNoSQL](https://twitter.com/BestNoSQL) **(~350)**
 - [@BestBash](https://twitter.com/BestBash)
-- [@RESTDaily](https://twitter.com/RESTDaily) **(~300)**
+- [@RESTDaily](https://twitter.com/RESTDaily) **(~400)**
 - [@ServerFaultBest](https://twitter.com/ServerFaultBest)
 - [@AskUbuntuBest](https://twitter.com/AskUbuntuBest)
 - [@FacebookDigest](https://twitter.com/FacebookDigest)
