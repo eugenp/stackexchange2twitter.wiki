@@ -13,16 +13,16 @@ Focused on specific **programming languages**:
 - [@AspnetDaily](https://twitter.com/AspnetDaily) 
 - [@BestOfRuby](https://twitter.com/BestOfRuby)
 - [@BestPHP](https://twitter.com/BestPHP) 
-- [@ThinkJavaScript](https://twitter.com/ThinkJavaScript) **(~450)**
-- **[@ClojureFact](https://twitter.com/ClojureFact)** **(~600)**
-- **[@ScalaFact](https://twitter.com/ScalaFact)** **(~700)**
+- [@ThinkJavaScript](https://twitter.com/ThinkJavaScript) **(~650)**
+- **[@ClojureFact](https://twitter.com/ClojureFact)** **(~800)**
+- **[@ScalaFact](https://twitter.com/ScalaFact)** **(~850)**
 - [@JavaFact](https://twitter.com/JavaFact) **(~450)**
 - [@DotNetFact](https://twitter.com/DotNetFact) 
-- [@JavaTopSO](https://twitter.com/JavaTopSO) **(~350)**
-- [@LispDaily](https://twitter.com/LispDaily) **(~350)**
+- [@JavaTopSO](https://twitter.com/JavaTopSO) **(~500)**
+- [@LispDaily](https://twitter.com/LispDaily) **(~450)**
 - [@ObjectiveCDaily](https://twitter.com/ObjectiveCDaily) **(~300)**
 - [@PerlDaily](https://twitter.com/PerlDaily) **(~300)**
-- **[@PythonDaily](https://twitter.com/PythonDaily)** **(~600)**
+- **[@PythonDaily](https://twitter.com/PythonDaily)** **(~950)**
 
 
 
