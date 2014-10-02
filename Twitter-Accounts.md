@@ -12,7 +12,7 @@ Most of these will publish **3-4 tweets each day**, from top questions **on Stac
 Focused on specific **programming languages**: 
 - [@AspnetDaily](https://twitter.com/AspnetDaily) 
 - [@BestOfRuby](https://twitter.com/BestOfRuby)
-- [@BestPHP](https://twitter.com/BestPHP) 
+- [@BestPHP](https://twitter.com/BestPHP) **(~400)**
 - **[@ThinkJavaScript](https://twitter.com/ThinkJavaScript)** **(~650)**
 - **[@ClojureFact](https://twitter.com/ClojureFact)** **(~800)**
 - **[@ScalaFact](https://twitter.com/ScalaFact)** **(~850)**
@@ -73,7 +73,7 @@ Focused on specific **frameworks, products and tools**:
 - [@ServerFaultBest](https://twitter.com/ServerFaultBest)
 - [@AskUbuntuBest](https://twitter.com/AskUbuntuBest)
 - [@FacebookDigest](https://twitter.com/FacebookDigest)
-- [@LinuxFact](https://twitter.com/LinuxFact)
+- [@LinuxFact](https://twitter.com/LinuxFact) **(~400)**
 - [@CssFact](https://twitter.com/CssFact)
 - [@LandOfSeo](https://twitter.com/LandOfSeo)
 - [@BestXML](https://twitter.com/BestXML)
