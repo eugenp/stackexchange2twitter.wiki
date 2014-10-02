@@ -16,7 +16,7 @@ Focused on specific **programming languages**:
 - **[@ThinkJavaScript](https://twitter.com/ThinkJavaScript)** **(~650)**
 - **[@ClojureFact](https://twitter.com/ClojureFact)** **(~800)**
 - **[@ScalaFact](https://twitter.com/ScalaFact)** **(~850)**
-- [@JavaFact](https://twitter.com/JavaFact) **(~450)**
+- **[@JavaFact](https://twitter.com/JavaFact)** **(~750)**
 - [@DotNetFact](https://twitter.com/DotNetFact) 
 - [@JavaTopSO](https://twitter.com/JavaTopSO) **(~500)**
 - [@LispDaily](https://twitter.com/LispDaily) **(~450)**
