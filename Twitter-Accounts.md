@@ -13,7 +13,7 @@ Focused on specific **programming languages**:
 - [@AspnetDaily](https://twitter.com/AspnetDaily) 
 - [@BestOfRuby](https://twitter.com/BestOfRuby)
 - [@BestPHP](https://twitter.com/BestPHP) 
-- [@ThinkJavaScript](https://twitter.com/ThinkJavaScript) **(~650)**
+- **[@ThinkJavaScript](https://twitter.com/ThinkJavaScript)** **(~650)**
 - **[@ClojureFact](https://twitter.com/ClojureFact)** **(~800)**
 - **[@ScalaFact](https://twitter.com/ScalaFact)** **(~850)**
 - [@JavaFact](https://twitter.com/JavaFact) **(~450)**
@@ -32,7 +32,7 @@ Focused on specific **frameworks, products and tools**:
 - [@BestRubyOnRails](https://twitter.com/BestRubyOnRails) **(~500)**
 - [@EclipseFacts](https://twitter.com/EclipseFacts)
 - [@BestAWS](https://twitter.com/BestAWS)
-- [@BestGit](https://twitter.com/BestGit) **(~650)**
+- **[@BestGit](https://twitter.com/BestGit)** **(~650)**
 - [@MavenFact](https://twitter.com/MavenFact)
 - [@BestJPA](https://twitter.com/BestJPA)
 - [@BestJSP](https://twitter.com/BestJSP)
@@ -78,6 +78,3 @@ Focused on specific **frameworks, products and tools**:
 - [@LandOfSeo](https://twitter.com/LandOfSeo)
 - [@BestXML](https://twitter.com/BestXML)
 - [@MultithreadFact](https://twitter.com/MultithreadFact)
-
-
-
