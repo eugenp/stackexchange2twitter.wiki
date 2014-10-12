@@ -53,9 +53,10 @@ git pull
 echo "Done"
 echo "Cleanup"
 
-export JAVA_OPTS="-Xmx1024m -XX:MaxPermSize=256m"
-export JAVA_OPTIONS="-Xmx1024m -XX:MaxPermSize=256m"
-export CATALINA_OPTS="-Xmx1024m -XX:MaxPermSize=256m"
+echo Using Java 8
+export JAVA_OPTS="-Xmx1500m"
+export JAVA_OPTIONS="-Xmx1500m"
+export CATALINA_OPTS="-Xmx1500m"
 
 /opt/tomcat/bin/catalina.sh stop
 sleep 2
@@ -72,7 +73,7 @@ rm -rf /opt/tomcat/work/Catalina/localhost/stackexchange2twitter/
 
 echo "" > /opt/tomcat/logs/catalina.out
 
-cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.5.0-SNAPSHOT.war /opt/tomcat/webapps/stackexchange2twitter.war
+cp /opt/git/stackexchange2twitter/target/stackexchange2twitter-0.6.0-SNAPSHOT.war /opt/tomcat/webapps/stackexchange2twitter.war
 
 /opt/tomcat/bin/catalina.sh start
 tail -f /opt/tomcat/logs/catalina.out
