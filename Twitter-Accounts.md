@@ -21,7 +21,7 @@ Focused on specific **programming languages**:
 - [@JavaTopSO](https://twitter.com/JavaTopSO) **(~500)**
 - [@LispDaily](https://twitter.com/LispDaily) **(~450)**
 - [@ObjectiveCDaily](https://twitter.com/ObjectiveCDaily) **(~450)**
-- [@PerlDaily](https://twitter.com/PerlDaily) **(~300)**
+- [@PerlDaily](https://twitter.com/PerlDaily)
 - **[@PythonDaily](https://twitter.com/PythonDaily)** **(~950)**
 
 
@@ -54,7 +54,7 @@ Focused on specific **frameworks, products and tools**:
 - [@SecurityFact](https://twitter.com/SecurityFact)
 - **[@BestAlgorithms](https://twitter.com/BestAlgorithms)** **(~900)**
 - [@CryptoFact](https://twitter.com/CryptoFact) **(~450)**
-- [@MathDaily](https://twitter.com/MathDaily) **(~350)**
+- [@MathDaily](https://twitter.com/MathDaily)
 - [@ParsingDaily](https://twitter.com/ParsingDaily)
 - [@PerformanceTip](https://twitter.com/PerformanceTip)
 - [@RegexDaily](https://twitter.com/RegexDaily)
@@ -67,7 +67,7 @@ Focused on specific **frameworks, products and tools**:
 - [@InTheAppleWorld](https://twitter.com/InTheAppleWorld)
 - [@BestJSON](https://twitter.com/BestJSON)
 - [@BestSQL](https://twitter.com/BestSQL) **(~450)**
-- [@BestNoSQL](https://twitter.com/BestNoSQL) **(~350)**
+- [@BestNoSQL](https://twitter.com/BestNoSQL)
 - [@BestBash](https://twitter.com/BestBash)
 - [@RESTDaily](https://twitter.com/RESTDaily) **(~400)**
 - [@ServerFaultBest](https://twitter.com/ServerFaultBest)
