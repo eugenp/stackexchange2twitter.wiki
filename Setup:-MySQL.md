@@ -11,7 +11,14 @@ sudo apt-get install -y mysql-server
 mysql -u root -p
 create user stackUser@localhost identified by 'somepass';
 CREATE schema if not exists stackexchange_prod;
-GRANT ALL ON *.* TO stackUser;
+GRANT ALL PRIVILEGES ON *.* TO stackUser@'localhost';
+flush privileges;
+GRANT ALL PRIVILEGES ON *.* TO stackUser@'%';
+flush privileges;
+```
+- then: 
+```
+sudo service mysql restart
 ```
 
 
