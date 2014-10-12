@@ -18,6 +18,14 @@ touch /opt/stack/twitter.properties
 echo "TODO: fill in this properties file with the right credentials for the twitter apps"
 ```
 
+## Initializing Repo
+```
+mkdir -p /opt/git/
+cd /opt/git/
+git clone https://github.com/eugenp/stackexchange2twitter.git
+git clone https://github.com/eugenp/java-stackexchange.git
+```
+
 
 ## Further Configuration
 `s3cmd --configure`
