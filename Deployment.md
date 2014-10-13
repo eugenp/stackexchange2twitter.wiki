@@ -24,6 +24,7 @@ mkdir -p /opt/git/
 cd /opt/git/
 git clone https://github.com/eugenp/stackexchange2twitter.git
 git clone https://github.com/eugenp/java-stackexchange.git
+git clone https://github.com/eugenp/tweet-value.git
 ```
 
 
@@ -42,6 +43,11 @@ crontab -e
 ```
 rm -rf /opt/git/java-stackexchange/target/
 cd /opt/git/java-stackexchange/
+git pull
+/opt/maven/bin/mvn clean install -Dmaven.test.skip=true
+
+rm -rf /opt/git/tweet-value/target/
+cd /opt/git/tweet-value/
 git pull
 /opt/maven/bin/mvn clean install -Dmaven.test.skip=true
 
