@@ -27,27 +27,27 @@ Focused on specific **programming languages**:
 
 
 Focused on specific **frameworks, products and tools**: 
-- **[@SpringTip](https://twitter.com/SpringTip)** **(~1200)**
+- **[@SpringTip](https://twitter.com/SpringTip)** **(~1350)**
 - [@AndroidFact](https://twitter.com/AndroidFact)
-- [@BestRubyOnRails](https://twitter.com/BestRubyOnRails) (~600)
-- [@EclipseFacts](https://twitter.com/EclipseFacts)
+- [@BestRubyOnRails](https://twitter.com/BestRubyOnRails) (~700)
+- [@EclipseFacts](https://twitter.com/EclipseFacts) (~500)
 - [@BestAWS](https://twitter.com/BestAWS)
-- **[@BestGit](https://twitter.com/BestGit)** **(~800)**
+- **[@BestGit](https://twitter.com/BestGit)** **(~950)**
 - [@MavenFact](https://twitter.com/MavenFact)
 - [@BestJPA](https://twitter.com/BestJPA)
 - [@BestJSP](https://twitter.com/BestJSP)
 - [@BestWPF](https://twitter.com/BestWPF)
 - [@BestOfCocoa](https://twitter.com/BestOfCocoa)
-- [@BestOfHTML5](https://twitter.com/BestOfHTML5) **(~750)**
+- [@BestOfHTML5](https://twitter.com/BestOfHTML5) **(~1000)**
 - [@DjangoDaily](https://twitter.com/DjangoDaily)
-- [@HTMLdaily](https://twitter.com/HTMLdaily) (~550)
+- [@HTMLdaily](https://twitter.com/HTMLdaily) (~750)
 - [@HttpClient4](https://twitter.com/HttpClient4)
-- [@HadoopDaily](https://twitter.com/HadoopDaily) **(~900)**
+- [@HadoopDaily](https://twitter.com/HadoopDaily) **(~1200)**
 - [@HibernateDaily](https://twitter.com/HibernateDaily)
 - [@iOSdigest](https://twitter.com/iOSdigest)
-- [@jQueryDaily](https://twitter.com/jQueryDaily) (~600)
+- [@jQueryDaily](https://twitter.com/jQueryDaily) (~750)
 - [@LandOfWordpress](https://twitter.com/LandOfWordpress)
-- [@MysqlDaily](https://twitter.com/MysqlDaily) (~500)
+- [@MysqlDaily](https://twitter.com/MysqlDaily) (~600)
 
 
 **CS**: 
