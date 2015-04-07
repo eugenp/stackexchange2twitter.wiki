@@ -15,7 +15,9 @@ GRANT ALL PRIVILEGES ON *.* TO stackUser@'localhost';
 flush privileges;
 GRANT ALL PRIVILEGES ON *.* TO stackUser@'%';
 flush privileges;
+exit
 ```
+
 - then: 
 ```
 sudo service mysql restart
