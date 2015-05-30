@@ -10,7 +10,7 @@ Most of these will publish **3-4 tweets each day**, from top questions **on Stac
 - several other smaller nieces that are not relevant for these accounts
 
 Focused on specific **programming languages**: 
-- [@AspnetDaily](https://twitter.com/AspnetDaily) 
+- [@AspnetDaily](https://twitter.com/AspnetDaily) (~550)
 - [@BestOfRuby](https://twitter.com/BestOfRuby)
 - [@BestPHP](https://twitter.com/BestPHP) (~650)
 - **[@ThinkJavaScript](https://twitter.com/ThinkJavaScript)** **(~1800)**
