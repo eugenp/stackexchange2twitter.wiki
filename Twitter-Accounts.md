@@ -31,7 +31,7 @@ Focused on specific **frameworks, products and tools**:
 - [@AndroidFact](https://twitter.com/AndroidFact)
 - [@BestRubyOnRails](https://twitter.com/BestRubyOnRails) (~850)
 - [@EclipseFacts](https://twitter.com/EclipseFacts) (~550)
-- [@BestAWS](https://twitter.com/BestAWS)
+- [@BestAWS](https://twitter.com/BestAWS) (~500)
 - **[@BestGit](https://twitter.com/BestGit)** **(~1150)**
 - [@MavenFact](https://twitter.com/MavenFact)
 - [@BestJPA](https://twitter.com/BestJPA)
@@ -43,7 +43,7 @@ Focused on specific **frameworks, products and tools**:
 - [@HTMLdaily](https://twitter.com/HTMLdaily) **(~1000)**
 - [@HttpClient4](https://twitter.com/HttpClient4)
 - [@HadoopDaily](https://twitter.com/HadoopDaily) **(~1500)**
-- [@HibernateDaily](https://twitter.com/HibernateDaily)
+- [@HibernateDaily](https://twitter.com/HibernateDaily) (~500)
 - [@iOSdigest](https://twitter.com/iOSdigest)
 - [@jQueryDaily](https://twitter.com/jQueryDaily) (~900)
 - [@LandOfWordpress](https://twitter.com/LandOfWordpress)
@@ -68,7 +68,7 @@ Focused on specific **frameworks, products and tools**:
 - [@BestJSON](https://twitter.com/BestJSON) (~650)
 - [@BestSQL](https://twitter.com/BestSQL) (~850)
 - [@BestNoSQL](https://twitter.com/BestNoSQL) (~650)
-- [@BestBash](https://twitter.com/BestBash)
+- [@BestBash](https://twitter.com/BestBash) (~500)
 - [@RESTDaily](https://twitter.com/RESTDaily) (~700)
 - [@ServerFaultBest](https://twitter.com/ServerFaultBest)
 - [@AskUbuntuBest](https://twitter.com/AskUbuntuBest)
