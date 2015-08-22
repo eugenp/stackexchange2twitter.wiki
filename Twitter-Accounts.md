@@ -17,7 +17,7 @@ Focused on specific **programming languages**:
 - **[@ClojureFact](https://twitter.com/ClojureFact)** **(~1550)**
 - **[@ScalaFact](https://twitter.com/ScalaFact)** **(~1600)**
 - **[@JavaFact](https://twitter.com/JavaFact)** **(~1700)**
-- [@DotNetFact](https://twitter.com/DotNetFact) 
+- [@DotNetFact](https://twitter.com/DotNetFact) (750)
 - [@JavaTopSO](https://twitter.com/JavaTopSO) (~850)
 - [@LispDaily](https://twitter.com/LispDaily) (~850)
 - [@ObjectiveCDaily](https://twitter.com/ObjectiveCDaily)
@@ -52,9 +52,9 @@ Focused on specific **frameworks, products and tools**:
 
 **CS**: 
 - [@SecurityFact](https://twitter.com/SecurityFact)
-- **[@BestAlgorithms](https://twitter.com/BestAlgorithms)** **(~1450)**
-- [@CryptoFact](https://twitter.com/CryptoFact) (~650)
-- [@MathDaily](https://twitter.com/MathDaily) (~850)
+- **[@BestAlgorithms](https://twitter.com/BestAlgorithms)** **(~2250)**
+- [@CryptoFact](https://twitter.com/CryptoFact) (~850)
+- [@MathDaily](https://twitter.com/MathDaily) (~1050)
 - [@ParsingDaily](https://twitter.com/ParsingDaily)
 - [@PerformanceTip](https://twitter.com/PerformanceTip)
 - [@RegexDaily](https://twitter.com/RegexDaily)
@@ -65,16 +65,16 @@ Focused on specific **frameworks, products and tools**:
 - [@BestOfCloud](https://twitter.com/BestOfCloud)
 - [@GoogleDigest](https://twitter.com/GoogleDigest)
 - [@InTheAppleWorld](https://twitter.com/InTheAppleWorld)
-- [@BestJSON](https://twitter.com/BestJSON) (~650)
-- [@BestSQL](https://twitter.com/BestSQL) (~850)
-- [@BestNoSQL](https://twitter.com/BestNoSQL) (~650)
-- [@BestBash](https://twitter.com/BestBash) (~500)
-- [@RESTDaily](https://twitter.com/RESTDaily) (~700)
+- [@BestJSON](https://twitter.com/BestJSON) (~750)
+- [@BestSQL](https://twitter.com/BestSQL) (~950)
+- [@BestNoSQL](https://twitter.com/BestNoSQL) (~750)
+- [@BestBash](https://twitter.com/BestBash)
+- [@RESTDaily](https://twitter.com/RESTDaily) (~800)
 - [@ServerFaultBest](https://twitter.com/ServerFaultBest)
 - [@AskUbuntuBest](https://twitter.com/AskUbuntuBest)
 - [@FacebookDigest](https://twitter.com/FacebookDigest)
-- [@LinuxFact](https://twitter.com/LinuxFact) (~650)
-- [@CssFact](https://twitter.com/CssFact) (~650)
+- [@LinuxFact](https://twitter.com/LinuxFact) (~750)
+- [@CssFact](https://twitter.com/CssFact) (~750)
 - [@LandOfSeo](https://twitter.com/LandOfSeo)
 - [@BestXML](https://twitter.com/BestXML)
 - [@MultithreadFact](https://twitter.com/MultithreadFact)
