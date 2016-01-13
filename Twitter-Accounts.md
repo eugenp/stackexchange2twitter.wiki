@@ -12,17 +12,17 @@ Most of these will publish **3-4 tweets each day**, from top questions **on Stac
 Focused on specific **programming languages**: 
 - [@AspnetDaily](https://twitter.com/AspnetDaily)
 - [@BestOfRuby](https://twitter.com/BestOfRuby)
-- [@BestPHP](https://twitter.com/BestPHP) (~750)
-- **[@ThinkJavaScript](https://twitter.com/ThinkJavaScript)** **(~2300)**
-- **[@ClojureFact](https://twitter.com/ClojureFact)** **(~1550)**
-- **[@ScalaFact](https://twitter.com/ScalaFact)** **(~1600)**
-- **[@JavaFact](https://twitter.com/JavaFact)** **(~1700)**
-- [@DotNetFact](https://twitter.com/DotNetFact) (750)
-- [@JavaTopSO](https://twitter.com/JavaTopSO) (~850)
+- [@BestPHP](https://twitter.com/BestPHP) (~850)
+- **[@ThinkJavaScript](https://twitter.com/ThinkJavaScript)** **(~3400)**
+- **[@ClojureFact](https://twitter.com/ClojureFact)** **(~1900)**
+- **[@ScalaFact](https://twitter.com/ScalaFact)** **(~1900)**
+- **[@JavaFact](https://twitter.com/JavaFact)** **(~2000)**
+- [@DotNetFact](https://twitter.com/DotNetFact) (~1000)
+- [@JavaTopSO](https://twitter.com/JavaTopSO) (~1000)
 - [@LispDaily](https://twitter.com/LispDaily) (~850)
 - [@ObjectiveCDaily](https://twitter.com/ObjectiveCDaily)
 - [@PerlDaily](https://twitter.com/PerlDaily)
-- **[@PythonDaily](https://twitter.com/PythonDaily)** **(~2800)**
+- **[@PythonDaily](https://twitter.com/PythonDaily)** **(~3300)**
 
 
 
