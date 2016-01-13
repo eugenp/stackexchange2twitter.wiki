@@ -32,7 +32,7 @@ Focused on specific **frameworks, products and tools**:
 - [@BestRubyOnRails](https://twitter.com/BestRubyOnRails) (~1200)
 - [@EclipseFacts](https://twitter.com/EclipseFacts)
 - [@BestAWS](https://twitter.com/BestAWS)
-- [@BestGit](https://twitter.com/BestGit)**(~1800)**
+- [@BestGit](https://twitter.com/BestGit) **(~1800)**
 - [@MavenFact](https://twitter.com/MavenFact)
 - [@BestJPA](https://twitter.com/BestJPA)
 - [@BestJSP](https://twitter.com/BestJSP)
