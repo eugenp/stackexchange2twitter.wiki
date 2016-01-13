@@ -12,14 +12,14 @@ Most of these will publish **3-4 tweets each day**, from top questions **on Stac
 Focused on specific **programming languages**: 
 - [@AspnetDaily](https://twitter.com/AspnetDaily)
 - [@BestOfRuby](https://twitter.com/BestOfRuby)
-- [@BestPHP](https://twitter.com/BestPHP) (~850)
+- [@BestPHP](https://twitter.com/BestPHP)
 - **[@ThinkJavaScript](https://twitter.com/ThinkJavaScript)** **(~3400)**
 - **[@ClojureFact](https://twitter.com/ClojureFact)** **(~1900)**
 - **[@ScalaFact](https://twitter.com/ScalaFact)** **(~1900)**
 - **[@JavaFact](https://twitter.com/JavaFact)** **(~2000)**
 - [@DotNetFact](https://twitter.com/DotNetFact) (~1000)
 - [@JavaTopSO](https://twitter.com/JavaTopSO) (~1000)
-- [@LispDaily](https://twitter.com/LispDaily) (~850)
+- [@LispDaily](https://twitter.com/LispDaily)
 - [@ObjectiveCDaily](https://twitter.com/ObjectiveCDaily)
 - [@PerlDaily](https://twitter.com/PerlDaily)
 - **[@PythonDaily](https://twitter.com/PythonDaily)** **(~3300)**
@@ -29,7 +29,7 @@ Focused on specific **programming languages**:
 Focused on specific **frameworks, products and tools**: 
 - **[@SpringTip](https://twitter.com/SpringTip)** **(~2600)**
 - [@AndroidFact](https://twitter.com/AndroidFact)
-- [@BestRubyOnRails](https://twitter.com/BestRubyOnRails) **(~1200)**
+- [@BestRubyOnRails](https://twitter.com/BestRubyOnRails) (~1200)
 - [@EclipseFacts](https://twitter.com/EclipseFacts)
 - [@BestAWS](https://twitter.com/BestAWS)
 - [@BestGit](https://twitter.com/BestGit)**(~1800)**
@@ -45,7 +45,7 @@ Focused on specific **frameworks, products and tools**:
 - **[@HadoopDaily](https://twitter.com/HadoopDaily)** **(~2200)**
 - [@HibernateDaily](https://twitter.com/HibernateDaily)
 - [@iOSdigest](https://twitter.com/iOSdigest)
-- [@jQueryDaily](https://twitter.com/jQueryDaily) **(~1250)**
+- [@jQueryDaily](https://twitter.com/jQueryDaily) (~1250)
 - [@LandOfWordpress](https://twitter.com/LandOfWordpress)
 - [@MysqlDaily](https://twitter.com/MysqlDaily) (~1000)
 
@@ -54,7 +54,7 @@ Focused on specific **frameworks, products and tools**:
 - [@SecurityFact](https://twitter.com/SecurityFact)
 - **[@BestAlgorithms](https://twitter.com/BestAlgorithms)** **(~3000)**
 - [@CryptoFact](https://twitter.com/CryptoFact) (~1100)
-- [@MathDaily](https://twitter.com/MathDaily) **(~1300)**
+- [@MathDaily](https://twitter.com/MathDaily) (~1300)
 - [@ParsingDaily](https://twitter.com/ParsingDaily)
 - [@PerformanceTip](https://twitter.com/PerformanceTip)
 - [@RegexDaily](https://twitter.com/RegexDaily)
